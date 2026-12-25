@@ -1,0 +1,17 @@
+{
+  "name": "כשרות המטבח הביתי",
+  "short_name": "כשרות המטבח",
+  "start_url": "./",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "he",
+  "background_color": "#0f234c",
+  "theme_color": "#0f234c",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
